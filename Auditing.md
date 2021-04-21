@@ -5,7 +5,7 @@
 首先，安装Nuget包：
 
 ``` bash
-dotnet add package Saya.Web.EntityFramework.Auditing --version 1.0.0
+dotnet add package Saya.Web.EntityFramework.Auditing
 ```
 
 ## 审计实体
